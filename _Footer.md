@@ -1,0 +1,1 @@
+[Click here to view the documentation](https://github.com/krisb1220/minesweeper/wiki/Documentation)
