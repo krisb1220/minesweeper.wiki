@@ -1,1 +1,1 @@
-Welcome to the minesweeper wiki!
+Welcome to the Minesweeper by Energy Marketing Company wiki! Here you'll find the documentation for my Minesweeper game. 
